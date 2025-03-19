@@ -3,3 +3,4 @@
 * Start GitHub CodeSpaces and type `gcloud auth login` into the terminal. Follow the instruction to authenticate GCP access. 
 * Run the `cloud_config.sh` file by typing `bash opentofu/cloud_config.sh` in the terminal
 * copy-paste `tofu-key.json` into GitHub CodeSpaces secrets
+* tofu init -backend-config="bucket=${GCP_PROJECT_NAME}_state_bucket"
