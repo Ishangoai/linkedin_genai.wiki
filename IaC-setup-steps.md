@@ -1,5 +1,5 @@
 ### These steps outline what needs to be done to configure IaC (tofu) for a new GCP project
-* Add the following Github CodeSpaces secrets: `GCP_PROJECT_NAME`, `BUCKET_NAME`
+* Add the following Github CodeSpaces & GitHuB secrets: `GCP_PROJECT_NAME`, `BUCKET_NAME`
 * Start GitHub CodeSpaces and type `gcloud auth login` into the terminal. Follow the instruction to authenticate GCP access. 
 * Run the `cloud_config.sh` file by typing `source opentofu/cloud_config.sh` in the terminal
 * copy-paste `tofu-key.json` into GitHub CodeSpaces secrets as `GOOGLE_CREDENTIALS`
