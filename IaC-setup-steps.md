@@ -6,4 +6,4 @@
 * copy-paste `tofu-key.json` into GitHub CodeSpaces secrets as `GOOGLE_CREDENTIALS`
 * get the project number with `gcloud list projects` and create a GitHub Actions secret called `PROJECT_NUMBER`
 * initialize Opentofu `tofu init -backend-config="bucket=${GCP_PROJECT_NAME}_state_bucket"`
-
+**NB: If you don't initializee the tofu to  use the GCP bucket backend at this stage, Github action action will attempt to initialize it, and fail with "Message: 403 permission denied or bucket doesn't exist"**
